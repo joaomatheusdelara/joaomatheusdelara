@@ -1,229 +1,123 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:003B8E,100:007BFF&text=João%20Matheus%20de%20Lara&fontColor=ffffff&fontSize=38&fontAlignY=35&desc=Mobile%20%7C%20Integrações%20%7C%20Automação%20%7C%20Telemetria%20%7C%20Dados&descSize=17&descAlignY=58" />
+  <img width="100%" alt="João Matheus de Lara — Software, Hardware, IoT, Telemetria e IA" src="https://capsule-render.vercel.app/api?type=waving&height=195&color=0:001F4D,50:003B8E,100:007BFF&text=Jo%C3%A3o%20Matheus%20de%20Lara&fontColor=ffffff&fontSize=40&fontAlignY=34&desc=Software%20%7C%20Hardware%20%7C%20IoT%20%7C%20Telemetria%20%7C%20IA&descSize=19&descAlignY=56" />
 </p>
-
 
 <p align="center">
-  <a href="https://www.tsigo.com.br/" target="_blank">
-    <img src="https://img.shields.io/badge/TSIGO-site-0B5FFF?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-matheus-de-lara-629750298/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Matheus-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.twitch.tv/waynezika" target="_blank">
-    <img src="https://img.shields.io/badge/Twitch-waynezika-9146FF?style=for-the-badge&logo=twitch&logoColor=white" />
-  </a>
+  <img width="580" alt="Desenvolvimento mobile, integração de sensores e automação" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1600&color=3182FF&center=true&vCenter=true&width=580&height=40&lines=Aplicativos+para+quem+trabalha+em+campo;Sensores+conectados+%C3%A0+frota;Telemetria+e+alertas+em+tempo+real" />
 </p>
-
-<br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="38" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" height="38" />
+  <a href="https://www.tsigo.com.br/"><img alt="Site da TSIGO" src="https://img.shields.io/badge/TSIGO-Site-0B5FFF?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-matheus-de-lara-629750298/"><img alt="LinkedIn de João Matheus" src="https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Matheus-0A66C2?style=for-the-badge" /></a>
+  <a href="https://www.twitch.tv/waynezika"><img alt="Twitch de waynezika" src="https://img.shields.io/badge/Twitch-waynezika-9146FF?style=for-the-badge&logo=twitch&logoColor=white" /></a>
 </p>
 
----
+<!-- Adicione o link do seu perfil do Instagram junto aos outros contatos. -->
 
-## 👨‍💻 Sobre mim
+👨‍💻 Sobre mim
 
-Atuo no desenvolvimento de soluções tecnológicas completas, integrando **software, hardware e dados** para resolver problemas reais de operação.
+Sou João Matheus de Lara, sócio e diretor de tecnologia da TSIGO, em Guarapuava, Paraná. Desenvolvo sistemas que conectam veículos, sensores e aplicativos.
 
-Atualmente trabalho na **TSIGO**, atuando no desenvolvimento de sistemas e na busca constante por novas tecnologias voltadas ao mercado de **automação, rastreamento, gestão de frotas, telemetria e monitoramento em tempo real**.
+Gosto de acompanhar o caminho que um dado percorre, desde a leitura no equipamento até a tela de quem precisa tomar uma decisão. No transporte de congelados, por exemplo, isso significa conseguir ver onde o caminhão estava quando a temperatura da carga subiu e conferir se houve abertura da porta naquele momento.
 
-Tenho experiência prática em projetos **em produção**, com foco em **aplicações mobile, integrações, APIs, automações e sistemas operacionais para campo**.
-
----
-
-## ⚙️ O que eu gosto de desenvolver
+🛰️ Projetos em destaque
 
 <table>
   <tr>
-    <td width="50%">
-      <h3>🛰️ Rastreamento e telemetria</h3>
-      <p>Soluções para monitoramento em tempo real, gestão de frotas, eventos, alertas e dados operacionais.</p>
+    <td width="50%" valign="top">
+      <h3>Gestão de frotas</h3>
+      <p>Reúno localização em tempo real, histórico de rotas e identificação por RFID para ajudar a equipe a conferir quem dirigiu, por onde passou e quanto tempo ficou em cada parada.</p>
+      <sub>Laravel · MySQL · GPS · RFID</sub>
     </td>
-    <td width="50%">
-      <h3>📱 Aplicações mobile</h3>
-      <p>Aplicativos para operação em campo, motoristas, técnicos, checklists, jornada e sincronização com APIs.</p>
+    <td width="50%" valign="top">
+      <h3>Aplicativo para campo</h3>
+      <p>Desenvolvo recursos para motoristas registrarem a jornada e preencherem checklists mesmo sem sinal. Quando a conexão volta, o aplicativo sincroniza os registros.</p>
+      <sub>Flutter · Dart · APIs REST · Modo offline</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3>🔌 Integrações e automação</h3>
-      <p>Integrações com equipamentos, sensores, APIs, protocolos e regras automáticas para melhorar processos.</p>
+    <td valign="top">
+      <h3>Monitoramento de cargas</h3>
+      <p>Integro sensores de temperatura e abertura de portas no transporte refrigerado. Para cargas vivas, acompanho também a umidade e os níveis de CO₂.</p>
+      <sub>Bluetooth Low Energy · IoT · Sensores</sub>
     </td>
-    <td width="50%">
-      <h3>📊 Dados para operação</h3>
-      <p>Transformação de dados em relatórios, indicadores e decisões mais rápidas para empresas.</p>
+    <td valign="top">
+      <h3>Telemetria veicular</h3>
+      <p>Uso dados da rede CAN, como rotação, velocidade, temperatura do motor e consumo, para comparar viagens e identificar padrões de condução.</p>
+      <sub>CAN Bus · RPM · Horímetro · Consumo</sub>
     </td>
   </tr>
 </table>
 
----
+Parte dos projetos é privada para proteger dados de clientes, integrações e regras de negócio da TSIGO.
 
-## 💼 Stack em uso prático
-
-### Backend & APIs
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-EF3B2D?style=flat&logo=laravel&logoColor=white)
-![API](https://img.shields.io/badge/API-REST-lightgrey)
-![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1)
-
-### Mobile
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-orange?style=flat&logo=firebase&logoColor=white)
-![Offline](https://img.shields.io/badge/Offline--first-success)
-
-### Integrações, IoT e automação
-
-![MQTT](https://img.shields.io/badge/MQTT-IoT%20Messaging-22C55E)
-![Telemetria](https://img.shields.io/badge/Telemetria-RealTime-blue)
-![Sensores](https://img.shields.io/badge/IoT-Sensores-0AA8A7)
-![Automação](https://img.shields.io/badge/Automação-Eventos-orange)
-![Hardware](https://img.shields.io/badge/Hardware-Integração-8B5CF6)
-
-### Sistemas embarcados e base técnica
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-
----
-
-## 🎓 Base acadêmica e contato técnico
-
-Durante minha formação em **Análise e Desenvolvimento de Sistemas**, tive contato e desenvolvimento de atividades utilizando:
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
-
-Essa base contribuiu para minha evolução em **lógica, estrutura de dados, testes automatizados, banco de dados e boas práticas de desenvolvimento**.
-
----
-
-## 📌 Projetos em destaque
-
-> Alguns projetos são privados por envolverem regras de negócio, clientes, integrações e sistemas internos.
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🛰️ Plataforma de rastreamento e gestão de frotas</h3>
-      <p>Sistema para monitoramento em tempo real, eventos, alertas, relatórios e gestão operacional de veículos.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Backend-Laravel-red" />
-        <img src="https://img.shields.io/badge/Database-MySQL-4479A1" />
-        <img src="https://img.shields.io/badge/Telemetria-RealTime-blue" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3>📱 App mobile operacional</h3>
-      <p>Aplicativo Flutter para uso em campo, com operação offline, sincronização de dados e integração com APIs.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Mobile-Flutter-02569B" />
-        <img src="https://img.shields.io/badge/API-REST-lightgrey" />
-        <img src="https://img.shields.io/badge/Offline--first-success" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🌡️ Sensores e monitoramento</h3>
-      <p>Soluções com sensores de temperatura, umidade, CO₂ e outros dados para controle operacional.</p>
-      <p>
-        <img src="https://img.shields.io/badge/IoT-Sensores-0AA8A7" />
-        <img src="https://img.shields.io/badge/MQTT-Messaging-22C55E" />
-        <img src="https://img.shields.io/badge/Dados-Operacionais-8B5CF6" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3>🚚 Telemetria e automações</h3>
-      <p>Integrações voltadas para eventos, comportamento de condução, alertas, regras automáticas e relatórios.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Automação-Eventos-orange" />
-        <img src="https://img.shields.io/badge/Telemetria-CAN-blue" />
-        <img src="https://img.shields.io/badge/Relatórios-Gestão-114474" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🚀 Projetos privados também contam
-
-Mesmo com vários projetos privados, mantenho meus códigos organizados no GitHub para ter:
-
-- Histórico de evolução dos sistemas
-- Controle de versões
-- Backup seguro dos projetos
-- Organização por aplicação, API e módulo
-- Facilidade para apresentar algum projeto específico no futuro
-
----
-
-## 📊 Atividade no GitHub
+🧰 Tecnologias que utilizo
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joaomatheusdelara&theme=tokyo-night&hide_border=true&area=true" />
+  <strong>Backend, dados e aplicativos</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,python,dart,flutter,firebase&theme=dark" alt="PHP, Laravel, MySQL, Python, Dart, Flutter e Firebase" />
 </p>
 
----
-
-## 🐍 Contribuições em movimento
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/joaomatheusdelara/joaomatheusdelara/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <strong>Desenvolvimento web</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,astro,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Astro e Tailwind CSS" />
 </p>
 
----
-
-## 🧊 Contribuições 3D
-
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contributions" />
+  <strong>Infraestrutura e ferramentas</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,nginx,git,github,vscode&theme=dark" alt="AWS, Linux, Ubuntu, Nginx, Git, GitHub e VS Code" />
 </p>
 
----
+Na infraestrutura do site da TSIGO, trabalhei na migração da AWS para a Oracle Cloud, com Laravel, Nginx e renovação automática do certificado HTTPS.
 
-## 🧠 Atualmente estudando e evoluindo em
+📡 Integrações e sistemas embarcados
 
-<table>
-  <tr>
-    <td width="33%">
-      <h3>📱 Mobile</h3>
-      <p>Melhorando aplicações Flutter, integração com APIs, Firebase e funcionamento offline.</p>
-    </td>
-    <td width="33%">
-      <h3>🛰️ Telemetria</h3>
-      <p>Aprofundando regras, eventos, dados em tempo real e comportamento operacional.</p>
-    </td>
-    <td width="33%">
-      <h3>⚙️ Automação</h3>
-      <p>Criando soluções para reduzir trabalho manual e melhorar processos internos.</p>
-    </td>
-  </tr>
-</table>
+Área
 
----
+Tecnologias e aplicações
+
+Integração de sistemas
+
+APIs REST, MQTT, sincronização offline e alertas por evento
+
+Eletrônica e programação
+
+Arduino, C e C++
+
+Leitura de dados
+
+CAN Bus, RFID e Bluetooth Low Energy
+
+Localização e comunicação
+
+GPS/GNSS, 4G, Wi-Fi e comunicação via satélite
+
+🤖 Inteligência artificial
 
 <p align="center">
+  <a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/ChatGPT-087F68?style=for-the-badge" alt="ChatGPT" /></a>
+  <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-B9512C?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /></a>
+  <img src="https://img.shields.io/badge/OpenAI-Codex-2563EB?style=for-the-badge" alt="OpenAI Codex" />
+</p>
+
+Uso ChatGPT, Claude e Codex para explorar ideias, revisar código e investigar falhas. Uma das aplicações que mais me interessa é comparar os dados enviados pelos equipamentos com os resultados dos relatórios para entender de onde vem uma diferença de quilometragem ou consumo.
+
+🧩 Impressão 3D e prototipagem
+
+Também gosto de testar ideias na bancada. Na impressão 3D, uso o OrcaSlicer e uma Creality Ender 3 para produzir peças em PLA. Um dos meus projetos foi uma série de chaveiros em formato de luva de Muay Thai. O desafio foi manter o logotipo legível em peças de apenas 4 e 5 cm.
+
+🎓 Formação
+
+Durante minha formação em Análise e Desenvolvimento de Sistemas, trabalhei com Java, JavaScript, Python, MySQL e Cypress em atividades de lógica, estruturas de dados, bancos de dados e testes automatizados.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,python,mysql,cypress&theme=dark" alt="Java, JavaScript, Python, MySQL e Cypress" />
+</p>
+
+<p align="center"><em>Gosto de descobrir como as coisas funcionam e o que posso fazer para melhorá-las.</em></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=joaomatheusdelara&label=Visitas%20ao%20perfil&color=0066CC&style=flat-square" alt="Visitas ao perfil" />
+</p>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:001F4D,50:003B8E,100:007BFF&height=95&section=footer" />
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:007BFF,100:003B8E" />
 </p>
