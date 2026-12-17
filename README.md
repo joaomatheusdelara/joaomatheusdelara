@@ -119,5 +119,4 @@ Durante minha formação em Análise e Desenvolvimento de Sistemas, trabalhei co
   <img src="https://komarev.com/ghpvc/?username=joaomatheusdelara&label=Visitas%20ao%20perfil&color=0066CC&style=flat-square" alt="Visitas ao perfil" />
 </p>
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:001F4D,50:003B8E,100:007BFF&height=95&section=footer" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:007BFF,100:003B8E" />
 </p>
